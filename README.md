@@ -69,6 +69,15 @@ Skilled in **Clean Architecture, BLoC/Cubit, GetX, Firebase, and RESTful API int
 
 ### 📱 Published Application
 
-**[Zabi — Google Play](https://play.google.com/store/apps/details?id=com.zabimuslima.app)**
+**[Zabi — Available on Google Play](https://play.google.com/store/apps/details?id=com.zabimuslima.app)**
 
-Contributed to the development of an Islamic mobile application published on Google Play, including prayer times, Quran Surahs, Duas, and Azkar.
+Contributed to the development and initial release of an Islamic mobile application with **1,000+ downloads** on Google Play during my internship at Madar Information Technology.
+
+- Developed 7 screens using Flutter, Dart, GetX, and REST APIs.
+- Refactored repetitive code into 3 reusable components to improve maintainability.
+- Collaborated with the development team using Git, pull requests, and code reviews.
+- Managed the initial publishing and release process through Google Play Console.
+
+<a href="https://play.google.com/store/apps/details?id=com.zabimuslima.app">
+  <img src="https://img.shields.io/badge/Google_Play-414141?style=for-the-badge&logo=google-play&logoColor=white" alt="Google Play"/>
+</a>
