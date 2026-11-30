@@ -58,11 +58,13 @@ Skilled in **Clean Architecture, BLoC/Cubit, GetX, Firebase, and RESTful API int
 
 | Project | Description | Technologies |
 |---|---|---|
-| [StreetBite](https://github.com/fatima304/StreetBite) | Food delivery app with authentication, meal browsing, cart, checkout, and localization. | Flutter, BLoC/Cubit, Clean Architecture, Firebase, Stripe |
-| [Cryptex](https://github.com/fatima304/Cryptex) | Cryptocurrency tracking app with live market data, authentication, and watchlist. | Flutter, Supabase, CoinGecko API, GetIt |
+| [Zabi — Google Play](https://play.google.com/store/apps/details?id=com.zabimuslima.app) | Published Islamic mobile app with 1,000+ downloads, featuring Quran Surahs, Duas, Azkar, and other Islamic services. | Flutter, Dart, GetX, REST APIs, Firebase |
+| [StreetBite](https://github.com/fatima304/StreetBite) | Bilingual food delivery app with authentication, meal browsing, favorites, cart, and checkout. | Flutter, BLoC/Cubit, Clean Architecture, Firebase, Stripe |
+| [Cryptex](https://github.com/fatima304/Cryptex) | Cryptocurrency tracking app with market data, authentication, and personalized watchlists. | Flutter, BLoC/Cubit, Clean Architecture, Supabase, CoinGecko API, GetIt |
 | [LazaShop](https://github.com/fatima304/LazaShop) | E-commerce app featuring product browsing, wishlist, cart, and test payments. | Flutter, BLoC/Cubit, Retrofit, Hive, Stripe |
-| [Habayeb](https://github.com/fatima304/HabayebApp) | Recipe discovery app with pagination, YouTube videos, and saved favorites. | Flutter, Firebase Auth, REST APIs, BLoC/Cubit |
-| [Pet Finder](https://github.com/fatima304/PetFinderApp) | Pet discovery app with search, favorites, app flavors, and crash monitoring. | Flutter, Retrofit, Firebase Crashlytics & Analytics |
+| [Pet Finder](https://github.com/fatima304/PetFinderApp/tree/main) | Pet discovery app with search, favorites, app flavors, and crash monitoring. | Flutter, BLoC/Cubit, Retrofit, Firebase Crashlytics & Analytics |
+| [Habayeb](https://github.com/fatima304/recipes-app) | Recipe discovery app with pagination, YouTube videos, and saved favorites. | Flutter, Firebase Auth, REST APIs, BLoC/Cubit |
+
 
 ### 📱 Published Application
 
