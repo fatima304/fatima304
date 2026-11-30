@@ -19,9 +19,6 @@ Skilled in **Clean Architecture, BLoC/Cubit, GetX, Firebase, and RESTful API int
   <a href="https://www.linkedin.com/in/fatmaatef11/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://fatmaportfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/>
-  </a>
 </p>
 
 ### 🛠️ Tech Stack
